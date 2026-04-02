@@ -1,0 +1,2 @@
+# Adalahpokonya
+INTINYA GADA
